@@ -2,10 +2,8 @@ import React from 'react';
 
 const indications = [
   'תאומים',
-  'חשד למקרוסומיה מעל 4 ק"ג',
   'שלית פתח / אקרטה',
   'קיסרי intrapartum',
-  'מעל 2 קיסרים בעבר',
   'BMI מעל 35',
   'PPH בעבר',
   'Grandmultipara – לידה 6 ומעלה',
