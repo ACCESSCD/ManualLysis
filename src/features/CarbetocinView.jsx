@@ -4,7 +4,6 @@ const indications = [
   'תאומים',
   'שלית פתח / אקרטה',
   'קיסרי intrapartum',
-  'BMI מעל 35',
   'PPH בעבר',
   'Grandmultipara – לידה 6 ומעלה',
 ];
